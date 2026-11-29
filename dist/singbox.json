@@ -81,7 +81,7 @@
       "tag": "[学术节点]美国01",
       "server": "US122201.ssgreen.org",
       "server_port": 443,
-      "uuid": "0fe9b2b4-4716-4455-8257-f4eb4adc7dff",
+      "uuid": "21010884-f3d3-494d-bd40-14b7eccb5383",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -92,7 +92,7 @@
       "tag": "[学术节点]美国02",
       "server": "US122202.ssgreen.org",
       "server_port": 443,
-      "uuid": "8a105246-2a4d-4e45-ab6c-8792647ee070",
+      "uuid": "c5963f0f-db20-4ad6-a8a0-985ad2ff4933",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -103,7 +103,7 @@
       "tag": "[学术节点]美国04",
       "server": "US122204.ssgreen.org",
       "server_port": 443,
-      "uuid": "418fbc47-d48e-4b35-b5f9-ad383f13a385",
+      "uuid": "a26979e4-ee93-44c8-aeb5-3f0e228f908b",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -114,7 +114,7 @@
       "tag": "[学术节点]美国05",
       "server": "US122205.ssgreen.org",
       "server_port": 443,
-      "uuid": "94e6433b-6400-47b9-86f2-bb4e6b2990ad",
+      "uuid": "91ba83c0-3980-4ebc-b08b-4c153fdaaa7c",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -125,7 +125,7 @@
       "tag": "[学术节点]美国06",
       "server": "US122206.ssgreen.org",
       "server_port": 443,
-      "uuid": "2059f8ee-927d-4b83-a89a-1c28c259a535",
+      "uuid": "34cc8b71-7028-4a58-8e1c-1b11be17d132",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -136,7 +136,7 @@
       "tag": "[学术节点]美国07",
       "server": "US122207.ssgreen.org",
       "server_port": 443,
-      "uuid": "711594cd-cfc1-403a-b074-d7bb5638e91d",
+      "uuid": "f345bcf5-208f-442f-b9d0-00915b652d4f",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -147,7 +147,7 @@
       "tag": "[学术节点]美国08",
       "server": "US122208.ssgreen.org",
       "server_port": 443,
-      "uuid": "dcaf872f-aa58-4e41-8a07-96d238dc9e18",
+      "uuid": "c1bc3d59-9486-40e0-93fb-cbbe0fdc9eaf",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -158,7 +158,7 @@
       "tag": "[学术节点]美国09",
       "server": "US122209.ssgreen.org",
       "server_port": 443,
-      "uuid": "8b5928a8-3646-432e-9f3e-a53cf65bc8fc",
+      "uuid": "8511f14a-5790-4bbc-bfb8-369ece5aabfa",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -169,7 +169,7 @@
       "tag": "[学术节点]日本04",
       "server": "JP032005.ssgreen.org",
       "server_port": 443,
-      "uuid": "4fdf013c-4ab4-4343-8418-62389bd637d8",
+      "uuid": "f0056d9a-9c6c-4463-9a4c-6f94986f8547",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -180,7 +180,7 @@
       "tag": "[学术节点]日本05",
       "server": "JP032006.ssgreen.org",
       "server_port": 443,
-      "uuid": "dfaf969f-43a8-4b58-9f41-0a793e12f67f",
+      "uuid": "9afb2dda-83aa-4f1f-a1d4-88611499b73f",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -191,7 +191,7 @@
       "tag": "[学术节点]日本06",
       "server": "JP032007.ssgreen.org",
       "server_port": 443,
-      "uuid": "e1fe8e8b-6d73-41bf-8cd2-22a04453c180",
+      "uuid": "1e105be5-87ae-4dab-8e89-e392de8247c7",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -202,7 +202,7 @@
       "tag": "[学术节点（高速）]美国01",
       "server": "US032010.westmgreen.com",
       "server_port": 443,
-      "uuid": "ffe6de5c-cef1-433a-8d8a-935762d35236",
+      "uuid": "06460b3a-85f9-4d70-a5de-bc0eb420b255",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -213,7 +213,7 @@
       "tag": "[学术节点（高速）]美国02",
       "server": "US032011.westmgreen.com",
       "server_port": 443,
-      "uuid": "02ac8575-40c7-460c-9637-e362c89c0d50",
+      "uuid": "e6c671c6-1997-4585-9866-72251af8227d",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -224,7 +224,7 @@
       "tag": "[学术节点（高速）]美国03",
       "server": "US032012.westmgreen.com",
       "server_port": 443,
-      "uuid": "16e63536-b25f-4b34-8d3c-7550826797ca",
+      "uuid": "445748f6-94ab-4f54-8e20-e98cc3641bef",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -235,7 +235,7 @@
       "tag": "[学术节点（高速）]美国04",
       "server": "US032013.ssgreen.org",
       "server_port": 443,
-      "uuid": "800dcee4-d364-428d-9d9b-28946893bf17",
+      "uuid": "fc9a561b-0788-4b92-8bc2-847cac1a35d8",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -246,7 +246,7 @@
       "tag": "[学术节点（高速）]美国05",
       "server": "US032014.ssgreen.org",
       "server_port": 443,
-      "uuid": "4c61afca-a46c-43b6-a6e2-e47674f017cc",
+      "uuid": "8c97bdd5-2c8f-4ff7-b5f5-d7d11098129b",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -257,7 +257,7 @@
       "tag": "[学术节点（高速）]日本01",
       "server": "JP032002.ssgreen.org",
       "server_port": 443,
-      "uuid": "36395a3e-53b0-45d9-803e-113ef45a842b",
+      "uuid": "30ab6753-fb02-411f-a468-068ea3850a8c",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -268,7 +268,7 @@
       "tag": "[学术节点（高速）]日本02",
       "server": "JP032011.ssgreen.org",
       "server_port": 443,
-      "uuid": "55d70cf0-3b9c-4e46-9f2b-d67091034440",
+      "uuid": "8ec01fdf-d357-40e1-9a33-3f055ef8e5a8",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -279,7 +279,7 @@
       "tag": "[学术节点（高速）]日本03",
       "server": "JP032012.ssgreen.org",
       "server_port": 443,
-      "uuid": "cdc938e5-4da2-4daa-a13d-4300ef0d3604",
+      "uuid": "3f3669c1-c1ff-422f-a079-ce5479c02a48",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -290,7 +290,7 @@
       "tag": "[学术节点（高速）]日本04",
       "server": "JP032001.ssgreen.org",
       "server_port": 443,
-      "uuid": "aa08fc16-b218-455f-b8d3-3e6e14e45510",
+      "uuid": "7a0664ed-5970-4f55-a8b0-e46ebfe9e6b7",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -301,7 +301,7 @@
       "tag": "[美国]美国03",
       "server": "US032017.ssgreen.org",
       "server_port": 443,
-      "uuid": "b0a3e6e7-e663-432b-a300-c499a074b3bd",
+      "uuid": "ef0d80d9-c257-47da-a4df-ed9e512278fa",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -312,7 +312,7 @@
       "tag": "[美国]美国04",
       "server": "US032018.ssgreen.org",
       "server_port": 443,
-      "uuid": "505ed13f-3373-409a-b866-5ac724f3dea9",
+      "uuid": "ca21a3b0-5ad1-4c3b-9499-dd7acfb5312b",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -323,7 +323,7 @@
       "tag": "[美国]美国05",
       "server": "US032019.ssgreen.org",
       "server_port": 443,
-      "uuid": "141529e3-b4bd-4265-91d3-fe2567c1ffdb",
+      "uuid": "a0ec3de0-ee29-4ae3-99ca-908cf9f2f70c",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -334,7 +334,7 @@
       "tag": "[美国]美国06",
       "server": "US032020.ssgreen.org",
       "server_port": 443,
-      "uuid": "7572dc62-1fe2-4dea-b183-5d3bc0eb6f89",
+      "uuid": "cee06331-1907-4606-97fa-abf0bb5f00f4",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -345,7 +345,7 @@
       "tag": "[美国]美国07",
       "server": "US032021.ssgreen.org",
       "server_port": 443,
-      "uuid": "f311bae0-9d72-4142-8f96-e2b470a9b295",
+      "uuid": "6c47498c-c07c-47d6-a0d3-4c09a2c28c2d",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -356,7 +356,7 @@
       "tag": "[美国]美国08",
       "server": "US032022.ssgreen.org",
       "server_port": 443,
-      "uuid": "c7fabcb3-406a-402c-bd46-895c4a97cf8f",
+      "uuid": "432ac50b-4090-45f7-bcda-86c98e0b60e2",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -367,7 +367,7 @@
       "tag": "[美国]美国09",
       "server": "US032023.ssgreen.org",
       "server_port": 443,
-      "uuid": "db902048-c38a-4cab-b18d-de7eb383866a",
+      "uuid": "8a8e5cac-e13b-4393-9043-21812fd45559",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -378,7 +378,7 @@
       "tag": "[美国]美国10",
       "server": "US032024.ssgreen.org",
       "server_port": 443,
-      "uuid": "266f2a47-941f-4450-bd42-8c5cbdcfb865",
+      "uuid": "c49ee8a5-e634-4111-8f35-d2f779ffed8a",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -389,7 +389,7 @@
       "tag": "[日本]日本01",
       "server": "JP032009.ssgreen.org",
       "server_port": 443,
-      "uuid": "accfdae3-391d-48ef-9ab9-65a1f16eeabe",
+      "uuid": "6bc8ee60-6fdd-4054-8fb6-f956ebcb414c",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -400,7 +400,7 @@
       "tag": "[日本]日本02",
       "server": "JP032010.ssgreen.org",
       "server_port": 443,
-      "uuid": "f0841a6d-8dde-4170-9516-cb15e7df4ab9",
+      "uuid": "335fd31d-999a-4bf6-8b3e-cf5e410b1a98",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -411,7 +411,7 @@
       "tag": "[日本]日本03",
       "server": "JP032008.ssgreen.org",
       "server_port": 443,
-      "uuid": "965ee6c1-ba23-4a79-9976-5c7255bacd24",
+      "uuid": "2a614517-ff2b-4383-a8b4-803d49c56a64",
       "transport": {
         "type": "ws",
         "path": "/wes"
@@ -422,7 +422,7 @@
       "tag": "[日本]日本05",
       "server": "JP032004.ssgreen.org",
       "server_port": 443,
-      "uuid": "f88ecdf4-f069-4857-92bf-c6a525af17c3",
+      "uuid": "4b4efdc0-2496-45b8-8be5-dda944c72c0b",
       "transport": {
         "type": "ws",
         "path": "/wes"

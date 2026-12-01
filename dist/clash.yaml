@@ -7,7 +7,7 @@ proxies:
   server: US122201.ssgreen.org
   tls: true
   type: vmess
-  uuid: c373985e-4b58-4888-8b93-839bdb4386c7
+  uuid: a99b8420-9610-425f-b350-32f93dc2d893
   ws-opts:
     path: /wes
 - alterId: 0
@@ -18,7 +18,7 @@ proxies:
   server: US122202.ssgreen.org
   tls: true
   type: vmess
-  uuid: d4f890b0-59b0-425a-a36d-7f44d5e2a475
+  uuid: 9441c735-c445-4fed-9387-c5a9a1a37090
   ws-opts:
     path: /wes
 - alterId: 0
@@ -51,7 +51,7 @@ proxies:
   server: US122206.ssgreen.org
   tls: true
   type: vmess
-  uuid: 75b3ff62-b9b1-490a-ac1d-f30dc54129d5
+  uuid: d6f5e97f-5c88-4772-b91e-8f1ea4b7c6d5
   ws-opts:
     path: /wes
 - alterId: 0
@@ -62,7 +62,7 @@ proxies:
   server: US122207.ssgreen.org
   tls: true
   type: vmess
-  uuid: beeb5a20-1453-43c0-830a-2417ec5b09eb
+  uuid: 09127056-14e4-4a46-aa58-f3506ebdce67
   ws-opts:
     path: /wes
 - alterId: 0
@@ -73,7 +73,7 @@ proxies:
   server: US122208.ssgreen.org
   tls: true
   type: vmess
-  uuid: 90658bcf-63d1-418d-b316-84b0d440ba0b
+  uuid: e9659acb-16db-416b-993c-591b2ab3ae7b
   ws-opts:
     path: /wes
 - alterId: 0
@@ -84,7 +84,7 @@ proxies:
   server: US122209.ssgreen.org
   tls: true
   type: vmess
-  uuid: b8fce6ce-7a4f-4fd5-96b6-e524fca2d3f4
+  uuid: d2e5805a-a5c4-4594-8ed9-68f795aa37ac
   ws-opts:
     path: /wes
 - alterId: 0
@@ -95,7 +95,7 @@ proxies:
   server: JP032005.ssgreen.org
   tls: true
   type: vmess
-  uuid: c285b1b9-9a29-4c69-90cd-5962e8e48b58
+  uuid: ffb914a6-b128-441f-92ec-4ab80efbb6c2
   ws-opts:
     path: /wes
 - alterId: 0
@@ -128,7 +128,7 @@ proxies:
   server: US032010.westmgreen.com
   tls: true
   type: vmess
-  uuid: 30b265bc-fb12-406b-b563-0089a48b2209
+  uuid: 377135d7-895c-4b9f-a35b-560226896199
   ws-opts:
     path: /wes
 - alterId: 0
@@ -139,7 +139,7 @@ proxies:
   server: US032011.westmgreen.com
   tls: true
   type: vmess
-  uuid: e5bb0ced-c16d-4def-89ea-f3034645b17b
+  uuid: 5ea39e78-fb73-46c2-83f8-06fce227bcda
   ws-opts:
     path: /wes
 - alterId: 0
@@ -150,7 +150,7 @@ proxies:
   server: US032012.westmgreen.com
   tls: true
   type: vmess
-  uuid: 2c6d1179-c22d-4516-a628-aa604b4c2d8b
+  uuid: 4443b960-3c25-4e92-aadf-3f31463ba924
   ws-opts:
     path: /wes
 - alterId: 0
@@ -161,7 +161,7 @@ proxies:
   server: US032013.ssgreen.org
   tls: true
   type: vmess
-  uuid: 12fed797-03f9-4a93-a4f6-e372f747aed0
+  uuid: 23a0559a-42bb-4016-912b-7044f2a65dc6
   ws-opts:
     path: /wes
 - alterId: 0
@@ -172,7 +172,7 @@ proxies:
   server: US032014.ssgreen.org
   tls: true
   type: vmess
-  uuid: b5a1d7f9-665f-43cc-963f-0538cf0cdd56
+  uuid: 01cc52f2-ff22-433b-80b2-2c1b79aabaee
   ws-opts:
     path: /wes
 - alterId: 0
@@ -183,7 +183,7 @@ proxies:
   server: JP032002.ssgreen.org
   tls: true
   type: vmess
-  uuid: 607f6761-26ee-4f3c-95de-706bfa5101b4
+  uuid: 7a0a0e70-e565-46e6-a3a4-0fd5c91885eb
   ws-opts:
     path: /wes
 - alterId: 0
@@ -194,7 +194,7 @@ proxies:
   server: JP032011.ssgreen.org
   tls: true
   type: vmess
-  uuid: dd42916f-9ad8-4384-a6d9-29f2bd68cda4
+  uuid: 82d273fa-fab4-42b3-8018-f1ca7da4a078
   ws-opts:
     path: /wes
 - alterId: 0
@@ -205,7 +205,7 @@ proxies:
   server: JP032012.ssgreen.org
   tls: true
   type: vmess
-  uuid: 771c06c4-9b20-425b-932d-75ac7ce39b3a
+  uuid: 8cc72f82-38e4-43bd-9945-039dac1f1cbe
   ws-opts:
     path: /wes
 - alterId: 0
@@ -216,7 +216,7 @@ proxies:
   server: JP032001.ssgreen.org
   tls: true
   type: vmess
-  uuid: db8d6a56-b054-412c-978a-406afda873ea
+  uuid: 5dbe71e9-3202-478e-9613-14505b9c9d50
   ws-opts:
     path: /wes
 - alterId: 0
@@ -227,7 +227,7 @@ proxies:
   server: US032017.ssgreen.org
   tls: true
   type: vmess
-  uuid: 9c74a01b-0cd4-4eee-8ea3-0bcab523037c
+  uuid: 6b03d19f-58f2-4e95-9864-0864b395495b
   ws-opts:
     path: /wes
 - alterId: 0
@@ -238,7 +238,7 @@ proxies:
   server: US032018.ssgreen.org
   tls: true
   type: vmess
-  uuid: 00d72fe3-d9fb-4d38-aa60-7101a9112524
+  uuid: 18e594fc-d231-4be5-b2dc-2674403d1b94
   ws-opts:
     path: /wes
 - alterId: 0
@@ -260,7 +260,7 @@ proxies:
   server: US032020.ssgreen.org
   tls: true
   type: vmess
-  uuid: ca426495-6c01-4ddd-bd85-13d178f186e8
+  uuid: 383bb8cc-c443-412e-83dd-240f78f90203
   ws-opts:
     path: /wes
 - alterId: 0
@@ -271,7 +271,7 @@ proxies:
   server: US032021.ssgreen.org
   tls: true
   type: vmess
-  uuid: e548476f-3713-4500-a94d-cc90b186a6b7
+  uuid: 1eac3a70-8fc7-4f05-8582-ec94c6e7d101
   ws-opts:
     path: /wes
 - alterId: 0
@@ -282,7 +282,7 @@ proxies:
   server: US032022.ssgreen.org
   tls: true
   type: vmess
-  uuid: 633d5312-2f08-4687-aa67-1e9cd409753c
+  uuid: 1953bc2e-3973-4a28-9a16-b820f6215ad5
   ws-opts:
     path: /wes
 - alterId: 0
@@ -293,7 +293,7 @@ proxies:
   server: US032023.ssgreen.org
   tls: true
   type: vmess
-  uuid: cdc0cf46-af54-4c93-95ce-c157fc33a7f2
+  uuid: 2e80e5e5-ff67-4751-9753-ba7547742fc7
   ws-opts:
     path: /wes
 - alterId: 0
@@ -304,7 +304,7 @@ proxies:
   server: US032024.ssgreen.org
   tls: true
   type: vmess
-  uuid: e81f0366-eaa0-42b7-8097-32835aff2103
+  uuid: 6f9c8708-26c6-421f-b9a0-b978bbbd2846
   ws-opts:
     path: /wes
 - alterId: 0
@@ -326,7 +326,7 @@ proxies:
   server: JP032010.ssgreen.org
   tls: true
   type: vmess
-  uuid: 4ed18b06-b348-4352-a9b0-567991035b3b
+  uuid: c5febfe3-7ef5-4688-831b-3dfa3fb74ae8
   ws-opts:
     path: /wes
 - alterId: 0
@@ -337,7 +337,7 @@ proxies:
   server: JP032008.ssgreen.org
   tls: true
   type: vmess
-  uuid: efad1e9a-5a01-4453-8601-ccd9f8fe9ec0
+  uuid: 9c70d792-8a4f-4836-995c-10662b93f954
   ws-opts:
     path: /wes
 - alterId: 0
@@ -348,7 +348,7 @@ proxies:
   server: JP032004.ssgreen.org
   tls: true
   type: vmess
-  uuid: 599b8f1a-7adf-41ed-b005-19c21473da19
+  uuid: bb8664b6-c207-4697-b709-f3ebfa56b0ed
   ws-opts:
     path: /wes
 proxy-groups:

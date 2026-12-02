@@ -7,7 +7,7 @@ proxies:
   server: US122201.ssgreen.org
   tls: true
   type: vmess
-  uuid: a99b8420-9610-425f-b350-32f93dc2d893
+  uuid: 6234597f-9f4d-47d9-b81a-70b949842375
   ws-opts:
     path: /wes
 - alterId: 0
@@ -18,7 +18,7 @@ proxies:
   server: US122202.ssgreen.org
   tls: true
   type: vmess
-  uuid: 9441c735-c445-4fed-9387-c5a9a1a37090
+  uuid: cd80773c-07d4-43d1-97e5-dbe13c4976ee
   ws-opts:
     path: /wes
 - alterId: 0
@@ -29,7 +29,7 @@ proxies:
   server: US122204.ssgreen.org
   tls: true
   type: vmess
-  uuid: 9b91bbe6-4cf6-4164-bfa0-a0d49efb895f
+  uuid: f88ec95a-b870-469e-88db-5032381f5083
   ws-opts:
     path: /wes
 - alterId: 0
@@ -40,7 +40,7 @@ proxies:
   server: US122205.ssgreen.org
   tls: true
   type: vmess
-  uuid: a7f2c05c-e98e-4e6d-8e00-abc7e93ba02a
+  uuid: 2db0fa28-4923-424d-ac0d-d08b5e6d95d1
   ws-opts:
     path: /wes
 - alterId: 0
@@ -51,7 +51,7 @@ proxies:
   server: US122206.ssgreen.org
   tls: true
   type: vmess
-  uuid: d6f5e97f-5c88-4772-b91e-8f1ea4b7c6d5
+  uuid: 10b6d5af-913b-47f2-9d4e-d2c4ce7b4e97
   ws-opts:
     path: /wes
 - alterId: 0
@@ -62,7 +62,7 @@ proxies:
   server: US122207.ssgreen.org
   tls: true
   type: vmess
-  uuid: 09127056-14e4-4a46-aa58-f3506ebdce67
+  uuid: 1e86f86a-ea03-4b2b-8706-87bfeee50f47
   ws-opts:
     path: /wes
 - alterId: 0
@@ -73,7 +73,7 @@ proxies:
   server: US122208.ssgreen.org
   tls: true
   type: vmess
-  uuid: e9659acb-16db-416b-993c-591b2ab3ae7b
+  uuid: 9c921235-3b18-4fa3-95fb-7b3d109ea6ce
   ws-opts:
     path: /wes
 - alterId: 0
@@ -84,40 +84,7 @@ proxies:
   server: US122209.ssgreen.org
   tls: true
   type: vmess
-  uuid: d2e5805a-a5c4-4594-8ed9-68f795aa37ac
-  ws-opts:
-    path: /wes
-- alterId: 0
-  cipher: auto
-  name: '[学术节点]日本04'
-  network: ws
-  port: 443
-  server: JP032005.ssgreen.org
-  tls: true
-  type: vmess
-  uuid: ffb914a6-b128-441f-92ec-4ab80efbb6c2
-  ws-opts:
-    path: /wes
-- alterId: 0
-  cipher: auto
-  name: '[学术节点]日本05'
-  network: ws
-  port: 443
-  server: JP032006.ssgreen.org
-  tls: true
-  type: vmess
-  uuid: 95cb69ff-7837-45ba-83a5-f1a3e989f0c5
-  ws-opts:
-    path: /wes
-- alterId: 0
-  cipher: auto
-  name: '[学术节点]日本06'
-  network: ws
-  port: 443
-  server: JP032007.ssgreen.org
-  tls: true
-  type: vmess
-  uuid: deef2a20-60cd-4938-807c-c91490daa4a3
+  uuid: b109f966-2a06-463e-91cd-b21acc83a748
   ws-opts:
     path: /wes
 - alterId: 0
@@ -128,7 +95,7 @@ proxies:
   server: US032010.westmgreen.com
   tls: true
   type: vmess
-  uuid: 377135d7-895c-4b9f-a35b-560226896199
+  uuid: 5d12a3df-0db9-4757-bf6e-640fce8cf33c
   ws-opts:
     path: /wes
 - alterId: 0
@@ -139,7 +106,7 @@ proxies:
   server: US032011.westmgreen.com
   tls: true
   type: vmess
-  uuid: 5ea39e78-fb73-46c2-83f8-06fce227bcda
+  uuid: 6f85d677-1b59-4f17-af1e-4b6063af9f33
   ws-opts:
     path: /wes
 - alterId: 0
@@ -150,7 +117,7 @@ proxies:
   server: US032012.westmgreen.com
   tls: true
   type: vmess
-  uuid: 4443b960-3c25-4e92-aadf-3f31463ba924
+  uuid: 98e3dd53-d9f2-43a0-9321-22e5760f284b
   ws-opts:
     path: /wes
 - alterId: 0
@@ -161,7 +128,7 @@ proxies:
   server: US032013.ssgreen.org
   tls: true
   type: vmess
-  uuid: 23a0559a-42bb-4016-912b-7044f2a65dc6
+  uuid: d071d8ee-2c03-4787-a7af-2fdba56c719c
   ws-opts:
     path: /wes
 - alterId: 0
@@ -172,51 +139,7 @@ proxies:
   server: US032014.ssgreen.org
   tls: true
   type: vmess
-  uuid: 01cc52f2-ff22-433b-80b2-2c1b79aabaee
-  ws-opts:
-    path: /wes
-- alterId: 0
-  cipher: auto
-  name: '[学术节点（高速）]日本01'
-  network: ws
-  port: 443
-  server: JP032002.ssgreen.org
-  tls: true
-  type: vmess
-  uuid: 7a0a0e70-e565-46e6-a3a4-0fd5c91885eb
-  ws-opts:
-    path: /wes
-- alterId: 0
-  cipher: auto
-  name: '[学术节点（高速）]日本02'
-  network: ws
-  port: 443
-  server: JP032011.ssgreen.org
-  tls: true
-  type: vmess
-  uuid: 82d273fa-fab4-42b3-8018-f1ca7da4a078
-  ws-opts:
-    path: /wes
-- alterId: 0
-  cipher: auto
-  name: '[学术节点（高速）]日本03'
-  network: ws
-  port: 443
-  server: JP032012.ssgreen.org
-  tls: true
-  type: vmess
-  uuid: 8cc72f82-38e4-43bd-9945-039dac1f1cbe
-  ws-opts:
-    path: /wes
-- alterId: 0
-  cipher: auto
-  name: '[学术节点（高速）]日本04'
-  network: ws
-  port: 443
-  server: JP032001.ssgreen.org
-  tls: true
-  type: vmess
-  uuid: 5dbe71e9-3202-478e-9613-14505b9c9d50
+  uuid: cb291605-22b2-4753-b63e-bc9ae09ffbf9
   ws-opts:
     path: /wes
 - alterId: 0
@@ -227,7 +150,7 @@ proxies:
   server: US032017.ssgreen.org
   tls: true
   type: vmess
-  uuid: 6b03d19f-58f2-4e95-9864-0864b395495b
+  uuid: 1e095cd1-c05c-4ab9-9e7b-833869fe41e4
   ws-opts:
     path: /wes
 - alterId: 0
@@ -238,7 +161,7 @@ proxies:
   server: US032018.ssgreen.org
   tls: true
   type: vmess
-  uuid: 18e594fc-d231-4be5-b2dc-2674403d1b94
+  uuid: 40d42343-66d1-4c67-9b04-b20f7e62eefb
   ws-opts:
     path: /wes
 - alterId: 0
@@ -249,7 +172,7 @@ proxies:
   server: US032019.ssgreen.org
   tls: true
   type: vmess
-  uuid: 2ea9b076-c72e-450b-9733-fc7430385b25
+  uuid: eef230c6-b817-4be8-9f52-8831df44866e
   ws-opts:
     path: /wes
 - alterId: 0
@@ -260,7 +183,7 @@ proxies:
   server: US032020.ssgreen.org
   tls: true
   type: vmess
-  uuid: 383bb8cc-c443-412e-83dd-240f78f90203
+  uuid: c7f65306-2e6b-45c2-aacf-550a45d32a8d
   ws-opts:
     path: /wes
 - alterId: 0
@@ -271,7 +194,7 @@ proxies:
   server: US032021.ssgreen.org
   tls: true
   type: vmess
-  uuid: 1eac3a70-8fc7-4f05-8582-ec94c6e7d101
+  uuid: 5885c056-b2d4-4977-9412-00b12431f3e3
   ws-opts:
     path: /wes
 - alterId: 0
@@ -282,7 +205,7 @@ proxies:
   server: US032022.ssgreen.org
   tls: true
   type: vmess
-  uuid: 1953bc2e-3973-4a28-9a16-b820f6215ad5
+  uuid: 11d4be2a-2046-41ad-b7b8-5963743cd7d2
   ws-opts:
     path: /wes
 - alterId: 0
@@ -293,7 +216,7 @@ proxies:
   server: US032023.ssgreen.org
   tls: true
   type: vmess
-  uuid: 2e80e5e5-ff67-4751-9753-ba7547742fc7
+  uuid: 14b0939e-c5e7-4c50-9273-2447b0f3395b
   ws-opts:
     path: /wes
 - alterId: 0
@@ -304,51 +227,7 @@ proxies:
   server: US032024.ssgreen.org
   tls: true
   type: vmess
-  uuid: 6f9c8708-26c6-421f-b9a0-b978bbbd2846
-  ws-opts:
-    path: /wes
-- alterId: 0
-  cipher: auto
-  name: '[日本]日本01'
-  network: ws
-  port: 443
-  server: JP032009.ssgreen.org
-  tls: true
-  type: vmess
-  uuid: 96fec1b4-f456-48f8-9e04-6486f7ab303d
-  ws-opts:
-    path: /wes
-- alterId: 0
-  cipher: auto
-  name: '[日本]日本02'
-  network: ws
-  port: 443
-  server: JP032010.ssgreen.org
-  tls: true
-  type: vmess
-  uuid: c5febfe3-7ef5-4688-831b-3dfa3fb74ae8
-  ws-opts:
-    path: /wes
-- alterId: 0
-  cipher: auto
-  name: '[日本]日本03'
-  network: ws
-  port: 443
-  server: JP032008.ssgreen.org
-  tls: true
-  type: vmess
-  uuid: 9c70d792-8a4f-4836-995c-10662b93f954
-  ws-opts:
-    path: /wes
-- alterId: 0
-  cipher: auto
-  name: '[日本]日本05'
-  network: ws
-  port: 443
-  server: JP032004.ssgreen.org
-  tls: true
-  type: vmess
-  uuid: bb8664b6-c207-4697-b709-f3ebfa56b0ed
+  uuid: e5181366-20b2-4adb-8ffa-c5631b9342a8
   ws-opts:
     path: /wes
 proxy-groups:
@@ -362,18 +241,11 @@ proxy-groups:
   - '[学术节点]美国07'
   - '[学术节点]美国08'
   - '[学术节点]美国09'
-  - '[学术节点]日本04'
-  - '[学术节点]日本05'
-  - '[学术节点]日本06'
   - '[学术节点（高速）]美国01'
   - '[学术节点（高速）]美国02'
   - '[学术节点（高速）]美国03'
   - '[学术节点（高速）]美国04'
   - '[学术节点（高速）]美国05'
-  - '[学术节点（高速）]日本01'
-  - '[学术节点（高速）]日本02'
-  - '[学术节点（高速）]日本03'
-  - '[学术节点（高速）]日本04'
   - '[美国]美国03'
   - '[美国]美国04'
   - '[美国]美国05'
@@ -382,10 +254,6 @@ proxy-groups:
   - '[美国]美国08'
   - '[美国]美国09'
   - '[美国]美国10'
-  - '[日本]日本01'
-  - '[日本]日本02'
-  - '[日本]日本03'
-  - '[日本]日本05'
   type: url-test
   url: http://www.gstatic.com/generate_204
 - name: Manual

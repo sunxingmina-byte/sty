@@ -2,7 +2,7 @@ name: Update Subscriptions
 
 on:
   schedule:
-    - cron: '0 */2 * * *' # 每两小时执行一次
+    - cron: '17 3 * * 3' #每周三的凌晨 03:17 执行一次。
   workflow_dispatch:      # 支持手动触发
 
 jobs:
